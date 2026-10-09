@@ -1,0 +1,5 @@
+{
+  "summary": "Comprehensive presentation guide and codebase reference for the Pet Insurance POC project. Covers:\n- Full project overview and architecture\n- All data models and EF Core relationships\n- Complete API endpoint reference\n- Step-by-step workflow walkthrough (CreateQuote, premium calculation)\n- Deep dive into async/await, Task<T>, Generics, Value Tuples, IOptions<T>\n- Design patterns (Repository, Service Layer, DI, Options, Middleware)\n- Line-by-line explanation of key code sections\n- Full testing strategy (unit tests with Moq, integration tests with in-memory SQLite)\n- Configuration and settings system\n- 13 interview Q&A pairs covering all likely questions\n- Quick cheat sheet mapping concepts to file locations",
+  "updatedAt": "2026-10-09T01:47:37.097182Z",
+  "userFacing": true
+}
